@@ -1,0 +1,125 @@
+/* Caribusiness.it — page styles: Chi siamo */
+
+.about-hero { padding: 40px 0 8px; }
+.about-hero .tagline {
+  font-size: 1.2rem;
+  color: var(--c-text-soft);
+  max-width: 640px;
+}
+
+.mission-block {
+  background: var(--c-tint);
+}
+.mission-block blockquote {
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.5;
+  border-left: 4px solid var(--c-accent);
+  padding-left: 20px;
+  margin: 0 0 16px;
+}
+.mission-block p { color: var(--c-text-soft); max-width: 640px; }
+
+.principles-grid {
+  display: grid;
+  gap: 20px;
+  margin-top: 28px;
+}
+.principle-card {
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius);
+  padding: 22px;
+  background: #fff;
+}
+.principle-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+  font-size: 1.05rem;
+}
+.principle-card p { margin: 0; font-size: .95rem; color: var(--c-text-soft); }
+@media (min-width: 768px) {
+  .principles-grid { grid-template-columns: 1fr 1fr; }
+}
+
+.steps-list { list-style: none; padding: 0; margin: 28px 0 8px; counter-reset: step; }
+.steps-list li {
+  display: flex;
+  gap: 16px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--c-border);
+}
+.steps-list li:last-child { border-bottom: none; }
+.step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--c-accent);
+  color: var(--c-accent-dark);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.steps-list h3 { margin-bottom: 4px; font-size: 1.05rem; }
+.steps-list p { margin: 0; color: var(--c-text-soft); font-size: .95rem; }
+
+.timeline { list-style: none; padding: 0; margin: 28px 0 8px; position: relative; }
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 6px;
+  bottom: 6px;
+  width: 1px;
+  background: var(--c-border);
+}
+.timeline li { position: relative; padding: 0 0 24px 32px; }
+.timeline li:last-child { padding-bottom: 0; }
+.timeline li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 6px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--c-accent);
+}
+.timeline .year { font-weight: 700; color: var(--c-accent-dark); display: block; }
+.timeline p { margin: 2px 0 0; color: var(--c-text-soft); font-size: .95rem; }
+
+.team-grid { display: grid; gap: 20px; margin-top: 28px; }
+.team-card {
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius);
+  padding: 22px;
+  background: #fff;
+}
+.team-card h3 { font-size: 1.05rem; margin-bottom: 2px; }
+.team-card .role { font-size: .85rem; font-weight: 600; color: var(--c-accent-dark); display: block; margin-bottom: 8px; }
+.team-card p { margin: 0; font-size: .95rem; color: var(--c-text-soft); }
+@media (min-width: 768px) {
+  .team-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+.numbers-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 28px;
+  text-align: center;
+}
+.number-item .num {
+  display: block;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--c-accent-dark);
+  line-height: 1.2;
+}
+.number-item .label { font-size: .9rem; color: var(--c-text-soft); }
+@media (min-width: 768px) {
+  .numbers-row { grid-template-columns: repeat(4, 1fr); }
+}
